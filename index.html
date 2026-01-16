@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="id">
+<head> <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MALAKA BICARA | Portal Berita Independen</title>
+
+<style>
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  background: #f5f5f5;
+  color: #222;
+  line-height: 1.6;
+}
+
+header {
+  background: #ffffff;
+  border-bottom: 3px solid #b30000;
+}
+
+.top-header {
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo h1 {
+  color: #b30000;
+  font-size: 32px;
+  letter-spacing: 1px;
+}
+
+.logo span {
+  font-size: 13px;
+  color: #555;
+}
+
+nav {
+  background: #b30000;
+}
+
+nav ul {
+  max-width: 1200px;
+  margin: auto;
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+nav ul li a {
+  display: block;
+  padding: 14px 18px;
+  color: #fff;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+nav ul li a:hover {
+  background: #8f0000;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 25px auto;
+  padding: 0 15px;
+  display: grid;
+  grid-template-columns: 3fr 1fr;
+  gap: 25px;
+}
+
+.headline {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 4px;
+  border-left: 6px solid #b30000;
+  margin-bottom: 25px;
+}
+
+.headline h2 {
+  font-size: 26px;
+  margin-bottom: 10px;
+  color: #b30000;
+}
+
+.headline p {
+  color: #666;
+}
+
+.article-box {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 4px;
+  margin-bottom: 20px;
+}
+
+.article-box h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.article-box p {
+  color: #666;
+  font-size: 14px;
+}
+
+aside {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 4px;
+}
+
+aside h4 {
+  border-bottom: 2px solid #b30000;
+  padding-bottom: 8px;
+  margin-bottom: 15px;
+  font-size: 16px;
+}
+
+aside ul {
+  list-style: none;
+}
+
+aside ul li {
+  font-size: 14px;
+  padding: 8px 0;
+  border-bottom: 1px solid #eee;
+}
+
+footer {
+  background: #222;
+  color: #ccc;
+  padding: 30px 15px;
+  margin-top: 40px;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: auto;
+  text-align: center;
+  font-size: 14px;
+}
+
+
+@media (max-width: 768px) {
+  .container {
+    grid-template-columns: 1fr;
+  }
+
+  .logo h1 {
+    font-size: 26px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="top-header">
+    <div class="logo">
+      <h1>MALAKA BICARA</h1>
+      <span>Suara Kritis dari Perbatasan</span>
+    </div>
+  </div>
+
+  <nav>
+    <ul>
+      <li><a href="#">Beranda</a></li>
+      <li><a href="#">Politik</a></li>
+      <li><a href="#">Ekonomi</a></li>
+      <li><a href="#">Hukum</a></li>
+      <li><a href="#">Sosial</a></li>
+      <li><a href="#">Budaya</a></li>
+      <li><a href="#">Opini</a></li>
+    </ul>
+  </nav>
+</header>
+
+<div class="container">
+
+  <main>
+    <div class="headline">
+      <h2>Headline Utama</h2>
+      <p>Belum ada berita yang dipublikasikan oleh redaksi.</p>
+    </div>
+
+    <div class="article-box">
+      <h3>Berita Utama</h3>
+      <p>Konten berita akan ditampilkan di sini setelah redaksi melakukan publikasi.</p>
+    </div>
+
+    <div class="article-box">
+      <h3>Berita Lainnya</h3>
+      <p>Rubrik ini disiapkan untuk laporan mendalam, analisis, dan liputan khusus.</p>
+    </div>
+  </main>
+
+  <aside>
+    <h4>Tentang Media</h4>
+    <p style="font-size:14px;color:#555;">
+      MALAKA BICARA adalah portal berita independen yang berfokus
+      pada isu politik, ekonomi, sosial, dan budaya di wilayah
+      perbatasan Indonesia.
+    </p>
+
+    <h4>Fokus Liputan</h4>
+    <ul>
+      <li>Isu Perbatasan</li>
+      <li>Kebijakan Publik</li>
+      <li>Ekonomi Lokal</li>
+      <li>Budaya & Adat</li>
+      <li>Opini & Analisis</li>
+    </ul>
+  </aside>
+
+</div>
+
+<footer>
+  <div class="footer-container">
+    © 2026 MALAKA BICARA  
+    <br>
+    Independen · Kritis · Berpihak pada Kepentingan Publik
+  </div>
+</footer>
+
+</body>
+</html>
